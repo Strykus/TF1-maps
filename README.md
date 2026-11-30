@@ -5,6 +5,7 @@ This project documents 19 multiplayer maps from the original **Titanfall** that 
 
 <img width="1920" height="1080" alt="photo-collage png(1)" src="https://github.com/user-attachments/assets/00a6b69c-cf06-4039-b54d-7fe286c57c86" />
 
+You can get them on [Thunderstore](https://thunderstore.io/c/northstar/p/Avalar/)
 
 ## Maps
 
