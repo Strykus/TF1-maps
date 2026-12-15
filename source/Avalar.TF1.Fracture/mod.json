@@ -1,6 +1,6 @@
 {
   "Name": "Avalar.TF1.Fracture",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "LoadPriority": 200,
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Fracture in Titanfall 2",
@@ -101,6 +101,10 @@
       "ServerCallback": {
         "After": "TF1Evac_mp_tf1_fracture_Init"
       }
+    },
+    {
+      "RunOn": "SERVER && MP",
+      "Path": "sv_mp_tf1_fracture_titan_respawn.nut"
     }
   ],
   "Localisation": [

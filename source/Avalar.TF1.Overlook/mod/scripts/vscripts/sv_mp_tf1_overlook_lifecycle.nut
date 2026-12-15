@@ -11,8 +11,9 @@ void function TF1Port_mp_tf1_overlook_ServerInit()
  if(!Dev_CommandLineHasParm("-tf1-collision-editor") && ["lts", "ttdm", "tffa", "wlts", "fastball"].contains(GAMETYPE))
   ClassicMP_SetShouldTryIntroAndEpilogueWithoutClassicMP(true)
  ClassicMP_ForceDisableEpilogue(true)
- if ( ["ttdm","tffa","lts","wlts"].contains(GAMETYPE) )
-  TF1Overlook_RegisterReplacementSpawns()
+ // RespawnAsTitan can pick the BSP's info_replacement_titan_spawn points in any
+ // mode ("spawn as Titan" respawn choice), and spawn.nut reads .s.inUse on them.
+ TF1Overlook_RegisterReplacementSpawns()
  AddCallback_EntitiesDidLoad(TF1Port_mp_tf1_overlook_TitanLanding)
 }
 
