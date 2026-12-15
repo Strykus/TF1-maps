@@ -25,4 +25,32 @@ Console map name: `mp_tf1_outpost_207`
 | `ttdm` | Titan Team Deathmatch |
 | `fastball` | Fastball |
 
+</div>
+
+The Titanfall 1 campaign chapter for this map (Story Attrition, playlist `atrstry`) is in the
+`TF1_Campaign_Story` package.
+
+<h1 align="center">Starting the story chapter</h1>
+
+Start it from the console in two separate steps:
+
+```
+mp_gamemode atrstry; setplaylist atrstry
+```
+
+then, a few seconds later:
+
+```
+map mp_tf1_outpost_207
+```
+
+Do not type the playlist and `map` on one console line: the map can start loading before the story
+gamemode is registered, and the game may crash during loading.
+
 [TF1 Maps project](https://github.com/Strykus/TF1-maps)
+
+## 1.0.2
+
+- Contains the Outpost 207 story assets used by TF1_Campaign_Story (the Riggins and Messerli Atlas
+  with the TF1 XO-16), so the story package no longer overrides this map's paks.
+- The client VPK only provides the map (`MapOnly`) and no longer replaces shared Titanfall 2 files.
