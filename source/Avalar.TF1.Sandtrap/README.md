@@ -1,6 +1,10 @@
 <h1 align="center">Avalar TF1 Sandtrap</h1>
 <h3 align="center">Titanfall 1 port of the map Sandtrap in Titanfall 2</h3>
 
+***For server hosters*** check [Maps for dedicated server](https://pixeldrain.com/d/GivpkQe4) its version of the maps to not fill the server with useless textures to save space.
+
+***For client*** check [Maps for client in one](https://pixeldrain.com/d/sQWv2Kz9) its archive (25 gb) of all 19 maps for easier install.
+
 If you have issues with a map want to report a crash/bug please dm me on my discord: `_avalar`
 
 <img width="1920" height="1080" alt="mp_tf1_sandtrap" src="https://github.com/user-attachments/assets/88721632-5bec-4981-8afd-722c1c30f5c7" />

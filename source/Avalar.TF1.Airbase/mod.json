@@ -1,10 +1,17 @@
 {
   "Name": "Avalar.TF1.Airbase",
-  "Version": "1.0.1",
+  "Version": "1.0.3",
   "LoadPriority": 200,
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Airbase in Titanfall 2",
   "Scripts": [
+    {
+      "Path": "sv_mp_tf1_airbase_listen_models.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_airbase_ListenModels_Precache"
+      }
+    },
     {
       "Path": "ui_mp_tf1_airbase_register.nut",
       "RunOn": "( CLIENT || SERVER ) && MP",

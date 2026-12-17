@@ -1,10 +1,17 @@
 {
   "Name": "Avalar.TF1.Fracture",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "LoadPriority": 200,
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Fracture in Titanfall 2",
   "Scripts": [
+    {
+      "Path": "sv_mp_tf1_fracture_listen_models.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_fracture_ListenModels_Precache"
+      }
+    },
     {
       "Path": "ui_mp_tf1_fracture_register.nut",
       "RunOn": "( CLIENT || SERVER ) && MP",

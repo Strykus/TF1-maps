@@ -1,10 +1,17 @@
 {
   "Name": "Avalar.TF1.Sandtrap",
-  "Version": "1.0.0",
+  "Version": "1.0.3",
   "LoadPriority": 200,
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Sandtrap in Titanfall 2",
   "Scripts": [
+    {
+      "Path": "sv_mp_tf1_sandtrap_listen_models.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_sandtrap_ListenModels_Precache"
+      }
+    },
     {
       "Path": "ui_mp_tf1_sandtrap_register.nut",
       "RunOn": "( CLIENT || SERVER ) && MP",

@@ -1,6 +1,6 @@
 {
   "Name": "Avalar.TF1.Export",
-  "Version": "1.0.0",
+  "Version": "1.0.3",
   "LoadPriority": 200,
   "Dependencies": {
     "TF1_NS_CUSTOM": "Northstar.Custom"
@@ -8,6 +8,13 @@
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Export in Titanfall 2",
   "Scripts": [
+    {
+      "Path": "sv_mp_tf1_switchback_listen_models.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_switchback_ListenModels_Precache"
+      }
+    },
     {
       "Path": "lobby/sh_mp_tf1_switchback.gnut",
       "RunOn": "( CLIENT || SERVER ) && MP",
