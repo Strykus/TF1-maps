@@ -1,6 +1,6 @@
 {
   "Name": "Avalar.TF1.Nexus",
-  "Version": "1.0.4",
+  "Version": "1.0.6",
   "LoadPriority": 200,
   "Dependencies": {
     "TF1_NS_CUSTOM": "Northstar.Custom"
