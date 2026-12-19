@@ -1,0 +1,15 @@
+{
+  "Postload": {
+    "mp_tf1_sandtrap_minimap.rpak": "./TF1CompactBundleClientStockLobby\\mods\\Avalar.TF1.Sandtrap\\paks\\mp_tf1_sandtrap_patch.rpak",
+    "mp_tf1_sandtrap_menu_art.rpak": "ui.rpak"
+  },
+  "Aliases": {
+    "mp_tf1_sandtrap.rpak": "mp_coliseum.rpak",
+    "mp_tf1_sandtrap_loadscreen.rpak": "mp_tf1_sandtrap_menu_art.rpak"
+  },
+  "Atlases": {
+    "mp_tf1_sandtrap_menu_art.rpak": {
+      "ui_image_atlas/mp_tf1_sandtrap_preview.rpak": "ui_image_atlas/menu.rpak"
+    }
+  }
+}

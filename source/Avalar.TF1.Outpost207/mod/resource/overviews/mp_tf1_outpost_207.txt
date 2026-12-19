@@ -1,0 +1,14 @@
+"mp_tf1_outpost_207"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_outpost_207
+ }
+ pos_x -4214
+ pos_y 7101
+ scale 10.095
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}

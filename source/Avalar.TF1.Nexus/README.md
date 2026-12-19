@@ -1,9 +1,9 @@
 <h1 align="center">Avalar TF1 Nexus</h1>
 <h3 align="center">Titanfall 1 port of the map Nexus in Titanfall 2</h3>
 
-***For server hosters*** check [Maps for dedicated server](https://pixeldrain.com/d/GivpkQe4) its version of the maps to not fill the server with useless textures to save space.
+***For server hosters*** check [Maps for dedicated server](https://pixeldrain.com/d/CAHiPmL8/Avalar-TF1-19-Maps-Dedicated-2026-12-19.zip) its version of the maps to not fill the server with useless textures to save space.
 
-***For client*** check [Maps for client in one](https://pixeldrain.com/d/sQWv2Kz9) its archive (25 gb) of all 19 maps for easier install.
+***For client*** check [Maps for client in one](https://pixeldrain.com/d/CAHiPmL8/Avalar-TF1-19-Maps-Client-2026-12-19.zip) its archive (25 gb) of all 19 maps for easier install.
 
 If you have issues with a map want to report a crash/bug please dm me on my discord: `_avalar`
 

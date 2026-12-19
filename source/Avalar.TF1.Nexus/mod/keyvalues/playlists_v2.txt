@@ -1,0 +1,33 @@
+playlists
+{
+	Gamemodes
+	{
+		defaults
+		{
+			vars
+			{
+				idlekick_minutes 0
+				idlekick_min_alive_seconds 0
+			}
+		}
+		aitdm
+		{
+			vars
+			{
+				idlekick_minutes 0
+				idlekick_min_alive_seconds 0
+			}
+		}
+	}
+	Playlists
+	{
+		aitdm
+		{
+			vars
+			{
+				idlekick_minutes 0
+				idlekick_min_alive_seconds 0
+			}
+		}
+	}
+}

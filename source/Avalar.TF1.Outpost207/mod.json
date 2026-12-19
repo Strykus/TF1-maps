@@ -1,6 +1,6 @@
 {
   "Name": "Avalar.TF1.Outpost207",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "LoadPriority": 202,
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Outpost 207 in Titanfall 2",
@@ -79,6 +79,21 @@
       "RunOn": "CLIENT && MP",
       "ClientCallback": {
         "After": "TF1OutpostPanel_Init"
+      }
+    },
+    {
+      "Path": "cl_tf1_outpost_sky_cannons.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "Before": "TF1Outpost_SkyCannons_Precache",
+        "After": "TF1Outpost_SkyCannons_Init"
+      }
+    },
+    {
+      "Path": "sv_tf1_outpost_sky_cannons.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Outpost_SkyCannons_ServerPrecache"
       }
     }
   ],

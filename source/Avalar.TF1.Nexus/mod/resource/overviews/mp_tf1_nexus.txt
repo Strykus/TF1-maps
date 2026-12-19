@@ -1,0 +1,14 @@
+"mp_tf1_nexus"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_nexus
+ }
+ pos_x -9325
+ pos_y 10168
+ scale 17
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}

@@ -1,0 +1,14 @@
+{
+  "Aliases": {
+    "mp_tf1_nexus.rpak": "mp_coliseum.rpak",
+    "mp_tf1_nexus_loadscreen.rpak": "mp_tf1_nexus_menu_art.rpak"
+  },
+  "Postload": {
+    "mp_tf1_nexus_menu_art.rpak": "ui.rpak"
+  },
+  "Atlases": {
+    "mp_tf1_nexus_menu_art.rpak": {
+      "ui_image_atlas/mp_tf1_nexus_preview.rpak": "ui_image_atlas/menu.rpak"
+    }
+  }
+}

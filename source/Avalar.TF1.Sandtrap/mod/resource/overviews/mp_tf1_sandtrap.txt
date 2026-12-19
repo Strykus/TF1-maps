@@ -1,0 +1,14 @@
+"mp_tf1_sandtrap"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_sandtrap
+ }
+ pos_x -10729
+ pos_y 7783
+ scale 19
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}
