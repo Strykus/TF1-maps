@@ -1,8 +1,8 @@
 <h1 align="center">TF1 Maps</h1>
 <h3 align="center">Titanfall 1 maps not included in Titanfall 2</h3>
 
-files for dedicated [server 2 gigs archive ](https://pixeldrain.com/d/Q9NqW2cX/Avalar-TF1-19-Maps-Dedicated-2026-12-08.zip)
-You can get them all in one archive on my Pixeldrain: *Updating ZIP at the momment*  Archive is 25 gigs unarchived is 44 gigs
+files for dedicated [server 2 gigs archive ](https://pixeldrain.com/d/GivpkQe4)
+You can get them all in one archive on my [Pixeldrain](https://pixeldrain.com/d/sQWv2Kz9)  Archive is 25 gigs unarchived is 44 gigs
 Or on [Thunderstore](https://thunderstore.io/c/northstar/p/Avalar)  download maps you need 
 This project documents 19 multiplayer maps from the original **Titanfall** that are not included in **Titanfall 2**. Each map has its own README under `mapsreadme/`.
 
