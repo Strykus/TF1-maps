@@ -1,0 +1,341 @@
+{
+  "format": 1,
+  "map": "mp_tf1_fracture",
+  "events": {
+    "amb_fracture_computer_console_01": {
+      "nativeEvent": "amb_fracture_computer_console_01",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "amb_fracture_future_ac_fan_01": {
+      "nativeEvent": "amb_fracture_future_ac_fan_01",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "amb_fracture_int_closedroom": {
+      "nativeEvent": "amb_fracture_int_closedroom",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_fracture_int_room": {
+      "nativeEvent": "amb_fracture_int_room",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_fracture_waterfall_bottom1": {
+      "nativeEvent": "amb_fracture_waterfall_bottom1",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_fracture_waterfall_bottom2": {
+      "nativeEvent": "amb_fracture_waterfall_bottom2",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_fracture_waterfall_top1": {
+      "nativeEvent": "amb_fracture_waterfall_top1",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_fracture_waterfall_top2": {
+      "nativeEvent": "amb_fracture_waterfall_top2",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_bogie_warpin": {
+      "nativeEvent": "fracture_bogie_warpin",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_militia_titan_captain_intro": {
+      "nativeEvent": "fracture_militia_titan_captain_intro",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_rockshower": {
+      "nativeEvent": "fracture_rockshower",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_gravesintro_foley_part1": {
+      "nativeEvent": "fracture_scr_gravesintro_foley_part1",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_gravesintro_foley_part2": {
+      "nativeEvent": "fracture_scr_gravesintro_foley_part2",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_imcintro_backgroundgoblin1": {
+      "nativeEvent": "fracture_scr_imcintro_backgroundgoblin1",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_imcintro_backgroundgoblin2": {
+      "nativeEvent": "fracture_scr_imcintro_backgroundgoblin2",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_imcintro_crowsflyby": {
+      "nativeEvent": "fracture_scr_imcintro_crowsflyby",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_imcintro_dropship_amb": {
+      "nativeEvent": "fracture_scr_imcintro_dropship_amb",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_imctitan_captain_intro": {
+      "nativeEvent": "fracture_scr_imctitan_captain_intro",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_intro_dropship_amb": {
+      "nativeEvent": "fracture_scr_intro_dropship_amb",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_intro_dropship_dooropen": {
+      "nativeEvent": "fracture_scr_intro_dropship_dooropen",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_intro_dropship_warpjump": {
+      "nativeEvent": "fracture_scr_intro_dropship_warpjump",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_intro_dropshipin_1": {
+      "nativeEvent": "fracture_scr_intro_dropshipin_1",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_intro_dropshipin_2": {
+      "nativeEvent": "fracture_scr_intro_dropshipin_2",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_intro_shipby1": {
+      "nativeEvent": "fracture_scr_intro_shipby1",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_intro_shipby2": {
+      "nativeEvent": "fracture_scr_intro_shipby2",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_outro_dropshipflyin": {
+      "nativeEvent": "fracture_scr_outro_dropshipflyin",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_outro_dropshiphover": {
+      "nativeEvent": "fracture_scr_outro_dropshiphover",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_outro_dropshipwarpout": {
+      "nativeEvent": "fracture_scr_outro_dropshipwarpout",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_redeye_explode": {
+      "nativeEvent": "fracture_scr_redeye_explode",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_redeye_flyin": {
+      "nativeEvent": "fracture_scr_redeye_flyin",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_redeye_flyout": {
+      "nativeEvent": "fracture_scr_redeye_flyout",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_smallship_flyover_group": {
+      "nativeEvent": "fracture_scr_smallship_flyover_group",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_scr_smallship_flyover_single": {
+      "nativeEvent": "fracture_scr_smallship_flyover_single",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "fracture_turbine_lp": {
+      "nativeEvent": "fracture_turbine_lp",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "generic_dropshipleverpull": {
+      "nativeEvent": "generic_dropshipleverpull",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "megathumper_earthquake": {
+      "nativeEvent": "megathumper_earthquake",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "megathumper_impact": {
+      "nativeEvent": "megathumper_impact",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "militia_flyina_countdown_bish": {
+      "nativeEvent": "militia_flyina_countdown_bish",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "militia_flyina_countdown_sarah": {
+      "nativeEvent": "militia_flyina_countdown_sarah",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "militia_flyina_idle_bish": {
+      "nativeEvent": "militia_flyina_idle_bish",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "militia_flyina_idle_bish_typing1": {
+      "nativeEvent": "militia_flyina_idle_bish_typing1",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "militia_flyina_idle_bish_typing2": {
+      "nativeEvent": "militia_flyina_idle_bish_typing2",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "militia_flyina_idle_bish_typing3": {
+      "nativeEvent": "militia_flyina_idle_bish_typing3",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "militia_flyina_idle_bish_typing4": {
+      "nativeEvent": "militia_flyina_idle_bish_typing4",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "militia_flyina_idle_bish_typing5": {
+      "nativeEvent": "militia_flyina_idle_bish_typing5",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "militia_flyinb_exit_bish": {
+      "nativeEvent": "militia_flyinb_exit_bish",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "militia_flyinb_exit_sarah_alt": {
+      "nativeEvent": "militia_flyinb_exit_sarah_alt",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "music_fr_e3booth_mcor_lose": {
+      "nativeEvent": "music_fr_e3booth_mcor_lose",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_e3booth_mcor_pilotaction1": {
+      "nativeEvent": "music_fr_e3booth_mcor_pilotaction1",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_e3booth_mcor_pilotaction2": {
+      "nativeEvent": "music_fr_e3booth_mcor_pilotaction2",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_e3booth_mcor_titanaction1": {
+      "nativeEvent": "music_fr_e3booth_mcor_titanaction1",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_e3booth_mcor_titanaction2": {
+      "nativeEvent": "music_fr_e3booth_mcor_titanaction2",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_e3booth_mcor_titanfall1": {
+      "nativeEvent": "music_fr_e3booth_mcor_titanfall1",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_e3booth_mcor_titanfall2": {
+      "nativeEvent": "music_fr_e3booth_mcor_titanfall2",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_e3booth_mcor_winevac": {
+      "nativeEvent": "music_fr_e3booth_mcor_winevac",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_e3endinghit": {
+      "nativeEvent": "music_fr_e3endinghit",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_imc_opening": {
+      "nativeEvent": "music_fr_imc_opening",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "music_fr_militia_opening": {
+      "nativeEvent": "music_fr_militia_opening",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "music_fr_militia_pilotaction1": {
+      "nativeEvent": "music_fr_militia_pilotaction1",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_militia_pilotaction2": {
+      "nativeEvent": "music_fr_militia_pilotaction2",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_militia_titanaction1": {
+      "nativeEvent": "music_fr_militia_titanaction1",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_militia_titanaction2": {
+      "nativeEvent": "music_fr_militia_titanaction2",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_militia_titaneject1": {
+      "nativeEvent": "music_fr_militia_titaneject1",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "music_fr_militia_titanfall1": {
+      "nativeEvent": "music_fr_militia_titanfall1",
+      "gainDB": 0.0,
+      "enabled": false
+    },
+    "ss_amb_fracture_exterior_base2": {
+      "nativeEvent": "ss_amb_fracture_exterior_base2",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "thumper": {
+      "nativeEvent": "thumper",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "titan_down_loop": {
+      "nativeEvent": "titan_down_loop",
+      "gainDB": 0.0,
+      "enabled": true
+    }
+  }
+}

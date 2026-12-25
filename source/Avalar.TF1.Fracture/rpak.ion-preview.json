@@ -1,0 +1,14 @@
+{
+  "Aliases": {
+    "mp_tf1_fracture.rpak": "mp_coliseum.rpak",
+    "mp_tf1_fracture_loadscreen.rpak": "mp_tf1_fracture_menu_art.rpak"
+  },
+  "Postload": {
+    "mp_tf1_fracture_menu_art.rpak": "ui.rpak"
+  },
+  "Atlases": {
+    "mp_tf1_fracture_menu_art.rpak": {
+      "ui_image_atlas/mp_tf1_fracture_preview.rpak": "ui_image_atlas/menu.rpak"
+    }
+  }
+}

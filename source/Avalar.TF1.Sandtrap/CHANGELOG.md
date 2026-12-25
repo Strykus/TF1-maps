@@ -1,3 +1,6 @@
+## 1.0.7
+
+- Fixed a possible client crash while the map loads: two models over 1 MB were listed in the VPK as a single block.
 
 ## 1.0.6
 - Repackaged: the 1.0.4 archive used backslashes in file paths, which Linux tools could not read. No content changes.

@@ -1,0 +1,14 @@
+"mp_tf1_fracture"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_fracture
+ }
+ pos_x -9725
+ pos_y 10063
+ scale 20
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}
