@@ -1,6 +1,6 @@
 {
   "Name": "Avalar.TF1.Lagoon",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "LoadPriority": 200,
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Lagoon in Titanfall 2",

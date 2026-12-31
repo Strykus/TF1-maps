@@ -1,0 +1,2119 @@
+ENTITIES01
+{
+"origin" "2993.56 1956.61 620.24"
+"soundName" "amb_fracture_waterfall_bottom2"
+"targetname" "ambient_generic_6"
+"classname" "ambient_generic"
+}
+{
+"origin" "3021.56 1996.61 1090.24"
+"soundName" "amb_fracture_waterfall_top1"
+"targetname" "ambient_generic_7"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6920 440 32"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_3"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5813.86 284.818 32.0002"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_4"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5151.27 97.5913 32.502"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_5"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4722.5 259.585 31.9993"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_8"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4649.65 -480.564 31.9977"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_9"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4579.73 -42.4787 31.9975"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_10"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4026.35 -26.285 32.0025"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_11"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3566.13 -265.482 32.0012"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_12"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2627.04 -357.681 32.0018"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_13"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2415.67 27.4868 31.9994"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_14"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3125.21 -730.276 153.791"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_15"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3386.14 -1008.86 32.0021"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_16"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3690.69 -1543.57 32.0017"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_17"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4083.89 -1915.44 31.9983"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_18"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4037.3 -2402.8 31.9987"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_19"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4049.95 -2836.45 31.9992"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_20"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3412.31 -2756.77 31.9991"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_21"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3408.37 -3142.36 32.0026"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_22"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3651.26 -3452.7 32.0053"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_23"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5130.02 -3430.12 32.0018"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_24"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4795.91 -3598.06 32.0029"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_25"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5314.27 -3698.15 43.6794"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_26"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5100.91 -3811.29 33.8421"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_27"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5582.69 -3130.14 32.1215"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_28"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5368.89 -2782.25 32.0542"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_29"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6046.57 -3133.5 32.0064"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_30"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6447.68 -3087.43 31.9918"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_31"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6890.18 -2829.5 31.9962"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_32"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6917.82 -2451.11 58.9125"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_33"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6470.72 -2418.86 32.0007"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_34"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5875.54 -2421.86 32.0141"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_35"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5416.26 -2319.31 32.0063"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_36"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5760.84 -1946.63 31.9953"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_37"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5647.36 -2009.49 32.0043"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_38"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5798.82 -1672.06 79.9976"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_39"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6262.2 -1417.04 40.004"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_40"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4109.18 -346.3 31.9991"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_41"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4253.88 -581.684 31.9998"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_42"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4487.84 -644.654 32.0002"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_43"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2986.76 -195.259 31.9997"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_44"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2724.57 -102.989 32.0008"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_45"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3361.96 -40.2 32.0006"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_46"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5109.37 569.894 32.0008"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_47"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5038.49 937.9 36.3917"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_48"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5209.73 1282.55 32.0077"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_49"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5231.26 1548.79 32.632"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_50"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5158.67 1689.7 32.0057"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_51"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5263.85 2016.69 31.9996"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_52"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5519.57 2304.76 32.0011"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_53"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5847.61 2196.19 31.9964"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_54"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6138.99 1837.27 31.9995"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_55"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6765.73 1554.36 31.9978"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_56"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7144.1 1222.76 38.2567"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_57"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7304.61 787.309 32.0015"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_58"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8334.87 662.603 43.3348"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_59"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7837.63 1664.39 31.9984"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_60"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7611.37 1687 31.999"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_61"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7488.64 1831.26 32.0016"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_62"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8040.39 1674.89 31.9984"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_63"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8584.61 1676.14 31.999"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_64"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8890.58 1631.95 32.0047"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_65"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9001.55 1329.1 34.1972"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_66"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9207.13 2038.21 31.997"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_67"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9193.64 2387.83 32.0005"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_68"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9213.39 2783.99 31.9989"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_69"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9197.9 3303.41 32.0044"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_70"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9437.15 3369.71 32.0023"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_71"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9687.04 3294.48 32.0015"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_72"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9637.35 3501.05 32.0014"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_73"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9475.3 3518.13 32.0008"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_74"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9192.58 3515.58 31.9982"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_75"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9295.91 3806.46 32.0013"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_76"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9103.74 3863.55 32.0006"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_77"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8837.39 3831.32 35.8467"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_78"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8591.37 3806.32 32.2779"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_79"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8170.97 3813.15 32.0002"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_80"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7725.32 3791.5 31.9936"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_81"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7539.79 3674.45 31.9965"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_82"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7452.64 3502.58 31.9999"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_83"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7413.27 3360.45 31.9998"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_84"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7300.2 3168.27 31.9979"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_85"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7324.97 2882.83 32.0007"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_86"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7440 2551.97 32.0008"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_87"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7487.22 2205.9 31.9972"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_88"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2411.43 390.39 32.0039"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_89"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2094.84 69.6134 32.0003"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_90"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1921.2 -71.1367 32.0019"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_91"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1277.61 -343.931 39.9989"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_93"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1564.17 -96.5511 32.0014"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_92"
+"classname" "ambient_generic"
+}
+{
+"origin" "-865.93 -231.588 31.9994"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_94"
+"classname" "ambient_generic"
+}
+{
+"origin" "-552.333 -109.572 32.3317"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_95"
+"classname" "ambient_generic"
+}
+{
+"origin" "-306.978 123.424 31.9964"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_96"
+"classname" "ambient_generic"
+}
+{
+"origin" "-521.993 240.237 32.5093"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_97"
+"classname" "ambient_generic"
+}
+{
+"origin" "-930.022 96.1417 31.9993"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_98"
+"classname" "ambient_generic"
+}
+{
+"origin" "-622.12 445.868 31.9969"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_99"
+"classname" "ambient_generic"
+}
+{
+"origin" "-461.315 610.722 32.0018"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_100"
+"classname" "ambient_generic"
+}
+{
+"origin" "-481.752 1033.75 31.9961"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_101"
+"classname" "ambient_generic"
+}
+{
+"origin" "-695.901 1154.98 33.0431"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_102"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7220.79 4352.54 50.0441"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_103"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7553.79 4508.21 47.4943"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_104"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9614.91 6320.95 81.1413"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_105"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7560.95 6060.91 37.7873"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_106"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7328.2 6178.46 45.1166"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_107"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7373.74 6459.08 40.0032"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_108"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7610.24 6240.51 32.7682"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_109"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7374.58 7691.13 35.5505"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_110"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7182.54 7833.27 34.2434"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_111"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7446.42 7960.28 37.9833"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_112"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6136.79 4375.69 32.0007"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_113"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6468.05 4748.78 32.0004"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_114"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6657.5 4954.96 32.0017"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_115"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6717.31 5120.7 32.0016"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_116"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6725.46 5387.94 32.3678"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_117"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6626.52 5708.12 32.3037"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_118"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6612.34 5970.72 32.7377"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_119"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6571.84 6270.35 32.0772"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_120"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6411.05 6379.26 32.0003"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_121"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6287.02 6510.12 31.9963"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_122"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6095.85 6370.86 31.9941"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_123"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5945.43 6437.84 36.4852"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_124"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6211.62 6854.3 32.0012"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_125"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6338.04 6980.05 31.996"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_126"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6181.23 7130.14 32.0037"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_127"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5963.5 6958.72 31.999"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_128"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6096.44 7259.73 32.006"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_129"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6076.88 7528.73 31.9977"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_130"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5944.54 7817.26 32.2115"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_131"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5793.09 8205.28 32.0059"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_132"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5338.32 8315.89 32.0041"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_133"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5063.73 8148.03 32.0003"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_134"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4905.57 7893.46 32.0014"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_135"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4947.2 7482.8 32.0027"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_136"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5183.93 7245.78 32.0053"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_137"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5389.76 7108.49 31.9916"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_138"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5603.37 7016.9 31.9887"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_139"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5740.57 6616.64 32.0056"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_140"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5600.9 6614.77 31.9966"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_141"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5476.38 6499.08 37.3182"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_142"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5200.06 6385.92 31.9954"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_143"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4974.87 6378.68 31.9989"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_144"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4568.66 6311.82 31.9945"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_145"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4325.1 6302.07 31.9954"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_146"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4112.4 6472.72 32.0064"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_147"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3913.56 6615.44 31.9925"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_148"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3718.45 6743.53 32.3022"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_149"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3345.64 6789.37 32.2221"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_150"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5618.67 4122.77 31.9958"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_151"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5643.27 4402.74 32.0067"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_152"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5130.47 4388.48 32.0036"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_153"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4871.86 4230.13 31.996"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_154"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4779.65 3978.7 31.9967"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_155"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4886.94 3833.58 32.0064"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_156"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5093.54 3680.05 31.9901"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_157"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5181.54 3503.39 32.001"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_158"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6449.53 3983.99 33.4521"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_159"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6371.96 3703.86 31.9991"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_160"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5863.58 3419.58 35.317"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_161"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6340.61 3116.47 32.0013"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_162"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4648.8 3552.29 32.0018"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_163"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4311.44 3663.73 32.0012"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_164"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3965.92 3760.02 32.0229"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_165"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3716.35 3841.81 32.0009"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_166"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3368.45 3834.45 38.583"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_167"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3547.65 3277.62 31.9995"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_168"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3322.04 3382.72 32.0022"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_169"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2869.98 3313.9 31.9958"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_170"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2536.31 3351.85 31.9953"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_171"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2545.62 2865.54 33.7633"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_172"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2385.82 3082.63 31.9997"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_173"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3000.18 3113.55 32.0022"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_174"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3578.08 4168.87 32.0004"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_175"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3416.1 4516.14 32.8113"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_176"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3074.53 4404.32 32.0046"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_177"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2799.27 2221.25 32.0022"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_178"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2672.6 1981.32 32.0011"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_179"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2451.83 1807.41 34.8671"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_180"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2981.59 3602.66 47.9207"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_181"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2632.91 3660.71 51.374"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_182"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2717.01 3973.11 45.0227"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_183"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3037.47 4021.1 44.3089"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_184"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2903.47 4687.87 31.9998"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_185"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2682.95 4967.61 32.0009"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_186"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2489.7 4725.69 31.9986"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_187"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2419.98 4398.9 32.1872"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_188"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2358.36 4087.66 32.969"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_189"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2390.66 3807.56 32.0001"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_190"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2384.34 3544.6 32.0384"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_191"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2439.26 4957.26 31.9968"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_192"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2292.43 4604.15 31.999"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_193"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2075.83 4255.87 33.8678"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_194"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1818.94 4007.44 31.9999"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_195"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1507.15 4177.59 32.9918"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_196"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1220.57 4325.4 31.9999"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_197"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1667.56 5183.68 32.0006"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_198"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1707.81 5440.58 32.4973"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_199"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2028.19 5156.01 32.0005"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_200"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2502.92 5178.12 32.0005"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_201"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2383.6 5398.97 33.1281"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_202"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2236.84 5579.27 33.4129"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_203"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1932.76 5748.28 38.6766"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_204"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1822.27 6152.52 33.9267"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_205"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1762.46 6388.69 32.0017"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_206"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1582.98 6223.42 31.9965"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_207"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1548.14 5746.16 31.9979"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_208"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1041.91 5384 37.911"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_209"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1270.87 4788.16 34.8136"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_210"
+"classname" "ambient_generic"
+}
+{
+"origin" "-891.351 4988 127.137"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_211"
+"classname" "ambient_generic"
+}
+{
+"origin" "-602.743 4828.92 32.0001"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_212"
+"classname" "ambient_generic"
+}
+{
+"origin" "-446.694 4634.26 37.0916"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_213"
+"classname" "ambient_generic"
+}
+{
+"origin" "-397.675 4364.61 32.0023"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_214"
+"classname" "ambient_generic"
+}
+{
+"origin" "-424.124 4074.09 33.3924"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_215"
+"classname" "ambient_generic"
+}
+{
+"origin" "-495.939 3916.44 37.5392"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_216"
+"classname" "ambient_generic"
+}
+{
+"origin" "-621.13 3712.77 35.1911"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_217"
+"classname" "ambient_generic"
+}
+{
+"origin" "-494.359 5169.13 32.001"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_218"
+"classname" "ambient_generic"
+}
+{
+"origin" "-529.304 5478.23 31.9995"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_219"
+"classname" "ambient_generic"
+}
+{
+"origin" "-752.742 5557.35 39.619"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_220"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1307.9 6082.69 32.0008"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_221"
+"classname" "ambient_generic"
+}
+{
+"origin" "-976.104 6280.45 39.7854"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_222"
+"classname" "ambient_generic"
+}
+{
+"origin" "-592.832 5905.55 32.5695"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_223"
+"classname" "ambient_generic"
+}
+{
+"origin" "-442.432 6177.78 32.3304"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_224"
+"classname" "ambient_generic"
+}
+{
+"origin" "-400.001 6553.46 50.3987"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_225"
+"classname" "ambient_generic"
+}
+{
+"origin" "-344.608 6977.99 31.9993"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_226"
+"classname" "ambient_generic"
+}
+{
+"origin" "-708.264 7107.59 32.0001"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_227"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1058.86 6986.78 42.1607"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_228"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1007.97 7237.75 32.1456"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_229"
+"classname" "ambient_generic"
+}
+{
+"origin" "-624.651 7421.64 35.6188"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_230"
+"classname" "ambient_generic"
+}
+{
+"origin" "-780.074 7603.54 32.0007"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_231"
+"classname" "ambient_generic"
+}
+{
+"origin" "-850.236 7906.2 31.9989"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_232"
+"classname" "ambient_generic"
+}
+{
+"origin" "-959.121 8146.31 32.0008"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_233"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1155.39 8294.29 32.0004"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_234"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1330.09 8524.08 31.9963"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_235"
+"classname" "ambient_generic"
+}
+{
+"origin" "-413.305 9365.4 33.3123"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_236"
+"classname" "ambient_generic"
+}
+{
+"origin" "-696.006 9153.07 32.0011"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_237"
+"classname" "ambient_generic"
+}
+{
+"origin" "-819.934 9030.5 31.9997"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_238"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1095.36 8979.35 31.9994"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_239"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1435.72 8960.77 32.0001"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_240"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1360.23 7428.36 38.652"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_241"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2946.39 6477.8 32.0793"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_242"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3399.67 6104.05 31.9961"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_243"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3234.55 5683.32 31.9954"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_244"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2677.48 6256.27 32.0009"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_245"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2275.53 6304.44 32.0015"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_246"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2381.44 6048.67 31.997"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_247"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2552.84 5797.48 31.9992"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_248"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2696.03 5594.06 32.4315"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_249"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2833.89 5430.67 32.0022"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_250"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3009.72 5339.08 31.9959"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_251"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2367.47 6621.35 31.9981"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_252"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2067.9 6566.7 31.9997"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_253"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1736.03 6712.01 32.678"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_254"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1580.85 6839.29 32.0031"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_255"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1229.09 6573.01 32.001"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_256"
+"classname" "ambient_generic"
+}
+{
+"origin" "-900.144 4212.52 43.1621"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_257"
+"classname" "ambient_generic"
+}
+{
+"origin" "-712.49 3712.76 31.9983"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_258"
+"classname" "ambient_generic"
+}
+{
+"origin" "-897.854 3562 34.359"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_259"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1439.72 3666 56.7629"
+"soundName" "Amb_Lagoon_Emitter_WaterLapShore"
+"targetname" "ambient_generic_260"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3233.99 923.73 37.0375"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3490.08 1490.97 32.0063"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap1"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3889.78 1115.13 31.9947"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap2"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3591.34 603.838 32.0037"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap3"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3884.93 710.241 32.0001"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap4"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4221.08 584.859 32.0055"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap5"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4629.22 948.672 31.9956"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap6"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2881.88 151.206 32"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap7"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1952.42 198.093 31.9996"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap8"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1552.95 66.9138 33.833"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap9"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1078.18 366.843 31.9989"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap10"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2027.16 944.82 47.9974"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap11"
+"classname" "ambient_generic"
+}
+{
+"origin" "-887.214 570.048 31.9999"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap12"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1322.36 733.066 31.9993"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap13"
+"classname" "ambient_generic"
+}
+{
+"origin" "-631.95 1605.92 32.0004"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap14"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4826.4 2191.37 32.0001"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap15"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6526.83 3396.83 32.0122"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap16"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6969.81 3198.6 31.9884"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap17"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7064.8 3860.8 32.0019"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap18"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6688.71 4360.33 31.9978"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap19"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7399.37 4193.81 31.9868"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap20"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8236.37 4256.37 31.9905"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap21"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8900.4 4217.12 32.0037"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap22"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8497.03 4788.15 32.0006"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap23"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8122.79 5095.08 32.0047"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap24"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7592.54 5094.99 31.997"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap25"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7157.89 5693.1 31.9852"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap26"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8005.17 5527.72 31.9856"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap27"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8611.71 1398.17 32.0122"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap28"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8037.44 1312.78 32.0005"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap29"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8336.85 880.252 32.0173"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap30"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7551.55 1257.99 31.995"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap31"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8929.25 991.133 39.1435"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap32"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9191.75 877.281 32.016"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap33"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9587.02 625.369 32.0076"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap34"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9491.86 1042.78 32.0017"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap35"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7567.98 377.145 32.0252"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap36"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6333.68 -61.6612 31.9966"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap37"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6630.26 -2039.72 31.993"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap38"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6262.62 -1738.38 31.9882"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap39"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5794.52 -1149.24 31.9962"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap40"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5235.84 -1089.57 32.0178"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap41"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4510.57 -1594.69 32.0061"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap42"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5170.26 -1755.38 31.9885"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap43"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4759.38 -2938.45 31.9899"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap44"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4769.85 -1985.22 32.0037"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap45"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4031.96 -1462.19 31.9847"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap46"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4331.78 -846.648 31.992"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap47"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4845.42 -1195.29 32.0087"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap48"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4907.17 -413.583 31.9888"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap49"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3568.21 -648.205 32.0027"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap50"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3741.76 244.67 32.0238"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap51"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2203.95 712.81 32"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap52"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1841.95 565.515 31.9999"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap53"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1695.67 4432.93 31.9937"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap54"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1691.49 4795.3 32.0012"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap55"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2708.29 4290.5 31.9998"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap56"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2956.26 5708.78 32.0011"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap57"
+"classname" "ambient_generic"
+}
+{
+"origin" "-5180.26 7032.09 32.0063"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap58"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4716.12 6780.23 32.0091"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap59"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4722.12 7476.24 31.994"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap60"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4657.64 7808.47 31.9999"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap61"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4430.02 7827.7 32.0013"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap62"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4308.28 7384.44 31.9952"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap63"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3881.87 7540.63 32.0025"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap64"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3541.47 7184.83 31.9979"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap65"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4081.9 7109.13 32.0038"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap66"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3010.06 6908.96 32.011"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap67"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6159.88 8125.52 32.0054"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap68"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6481.02 8257.09 31.9933"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap69"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6708.19 7540.08 32.01"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap70"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6922.42 6838.6 32.0076"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap71"
+"classname" "ambient_generic"
+}
+{
+"origin" "-7665.57 7255.99 32.001"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap72"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8563.47 6112.17 32.003"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap73"
+"classname" "ambient_generic"
+}
+{
+"origin" "-8863.64 5533.08 32.0115"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap74"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9542.44 5456.4 31.978"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap75"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9730.35 4162.47 32.0417"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap76"
+"classname" "ambient_generic"
+}
+{
+"origin" "-9925.97 2748.59 32.0543"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap77"
+"classname" "ambient_generic"
+}
+{
+"origin" "-10535.8 3477.79 32.0009"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap78"
+"classname" "ambient_generic"
+}
+{
+"origin" "-10605.1 2268.12 44.8412"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap79"
+"classname" "ambient_generic"
+}
+{
+"origin" "-10476.9 4387.47 186.649"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap80"
+"classname" "ambient_generic"
+}
+{
+"origin" "-6979.22 2098.6 32.0169"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap81"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2129.21 6967.2 31.9849"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap82"
+"classname" "ambient_generic"
+}
+{
+"origin" "-852.738 6493.64 31.9835"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap83"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1374.34 7787.58 32.0042"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap84"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1157.55 7425.52 32.005"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap85"
+"classname" "ambient_generic"
+}
+{
+"origin" "-722.225 9647.54 32.0083"
+"soundName" "Amb_Lagoon_Emitter_WaterLap"
+"targetname" "Amb_Emit_Waterlap86"
+"classname" "ambient_generic"
+}
+{
+"origin" "3073.31 2094.96 1610.44"
+"soundName" "Amb_Lagoon_Emitter_WaterfallTop"
+"targetname" "Amb_Emit_Waterfall"
+"classname" "ambient_generic"
+}
+{
+"origin" "2884.22 1992.77 1023.07"
+"soundName" "Amb_Lagoon_Emitter_WaterfallTop"
+"targetname" "Amb_Emit_Waterfall1"
+"classname" "ambient_generic"
+}
+{
+"origin" "2984.84 1917.88 591.062"
+"soundName" "Amb_Lagoon_Emitter_WaterfallBottom"
+"targetname" "Amb_Emit_WaterfallBottom"
+"classname" "ambient_generic"
+}
+{
+"origin" "2481.47 1964.36 548.675"
+"soundName" "Amb_Lagoon_Emitter_Stream"
+"targetname" "Amb_Emit_Stream"
+"classname" "ambient_generic"
+}
+{
+"origin" "2233 1977.59 501.873"
+"soundName" "Amb_Lagoon_Emitter_Stream"
+"targetname" "Amb_Emit_Stream1"
+"classname" "ambient_generic"
+}
+{
+"origin" "1889.74 2087.26 365.212"
+"soundName" "Amb_Lagoon_Emitter_Stream"
+"targetname" "Amb_Emit_Stream2"
+"classname" "ambient_generic"
+}
+{
+"origin" "1301.26 1993.12 114.939"
+"soundName" "Amb_Lagoon_Emitter_Stream"
+"targetname" "Amb_Emit_Stream4"
+"classname" "ambient_generic"
+}
+{
+"origin" "1563.55 1980.44 245.81"
+"soundName" "Amb_Lagoon_Emitter_Stream"
+"targetname" "Amb_Emit_Stream3"
+"classname" "ambient_generic"
+}

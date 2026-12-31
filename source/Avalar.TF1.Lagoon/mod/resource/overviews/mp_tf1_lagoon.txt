@@ -1,0 +1,14 @@
+"mp_tf1_lagoon"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_lagoon
+ }
+ pos_x -11140
+ pos_y 11373
+ scale 16
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}

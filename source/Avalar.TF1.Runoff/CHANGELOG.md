@@ -1,3 +1,7 @@
+## 1.0.5
+
+- Fixed a random crash on the server and on the client: three broken entries in the map collision near the machines on the platform rails.
+
 ## 1.0.4
 
 - Fixed a rare server crash: the collision of the lattice cages was made of thousands of tiny pieces, it is now two simple boxes per cage.

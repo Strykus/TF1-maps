@@ -1,0 +1,52 @@
+Water
+{
+	"$nodecal" "1"
+	$forceexpensive	1
+	$normalmap		"world/water/water_floating_village_nml"
+
+	$flowmap		"world/water/flowmaps/repeating_flowmapr"
+	$flow_normaluvscale	1000.0
+	$flow_worlduvscale	10
+	$flow_timeintervalinseconds	0.4	// Amount of time before the change happens
+	$flow_uvscrolldistance 	0.075	// Stretch of UV Distance before change over to second set of flow
+	$flow_bumpstrength 	2.4
+	$flow_timescale 	1.35
+
+	$flow_noise_texture	"world/water/water_noise"
+	$flow_noise_scale	0.01
+
+	$flow_debug 0
+
+
+	// Hack to force env mapping...but is not compatable with $reflecttexture
+	$forceenvmap 1
+	$envmap "env_cubemap"
+	$reflecttint		"{ 400 400 400 }"
+	$forcefresnel ".25"
+
+	
+	$abovewater 1
+	$bottommaterial "world/water/water_floating_village_beneath"
+
+	$fogenable 1
+	$fogstart -3000
+	$fogend 650
+	$lightmap 1
+
+	// DX11 fog---------------------------------
+	$foghalfdists "[ 70 80 80 ]"
+	$fogillum "[ 0.02 0.08 0.1 ]"
+	
+	//40 200 300
+	
+	%compilewater 1
+	%tooltexture "world/water/water_floating_village_nml"
+	$surfaceprop "water"
+
+ 	// refract on non-consoles only
+	$refracttexture "_rt_WaterRefraction"
+	$refractamount .2
+	$refracttint "{ 100 140 150 }"
+	$nonrefracttint "{ 23 50 55 }"
+}
+
